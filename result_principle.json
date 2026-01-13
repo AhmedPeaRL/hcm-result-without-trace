@@ -1,0 +1,8 @@
+{
+  "result": {
+    "persisted": false,
+    "attributed": false,
+    "replayable": false
+  },
+  "principle": "A result may exist without a trace."
+}
